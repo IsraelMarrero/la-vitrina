@@ -1,56 +1,11 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>La Vitrina · LFC Tenerife</title>
-<link rel="icon" href="assets/clubes/TEN.webp">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Vitrina · LFC Tenerife</title>
+  <script>location.replace('./dist/' + location.search + location.hash)</script>
+  <noscript><meta http-equiv="refresh" content="0;url=./dist/"></noscript>
 </head>
-<body>
-<header>
-<div class="wrap bar">
-<a class="brand" href="#inicio">
-<img src="assets/clubes/TEN.webp" alt="">LFC TENERIFE</a>
-<nav>
-</nav>
-<button id="find" aria-label="Buscar" title="Buscar">
-<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-<circle cx="10" cy="10" r="7"/>
-<path d="M15 15L22 22"/>
-</svg>
-</button>
-</div>
-</header>
-<main id="main">
-</main>
-<footer>
-<div class="wrap">LFC Tenerife · Archivo histórico de Fútbolchapas <a href="#archivo">Sobre los datos</a>
-</div>
-</footer>
-<dialog>
-<button id="close" aria-label="Cerrar">×</button>
-<h2>Buscar en La Vitrina</h2>
-<input id="query" type="search" placeholder="Jugador, competición o año" aria-label="Buscar en el archivo">
-<div id="results">
-</div>
-</dialog>
-<script src="datos.js">
-</script>
-<script src="js/modelo.js">
-</script>
-<script src="js/componentes.js">
-</script>
-<script src="js/inicio.js">
-</script>
-<script src="js/podio.js"></script>
-<script src="js/competiciones.js">
-</script>
-<script src="js/jugadores.js">
-</script>
-<script src="js/estadisticas.js">
-</script>
-<script src="app.js">
-</script>
-</body>
+<body><a href="./dist/">Abrir La Vitrina</a></body>
 </html>
